@@ -1,0 +1,23 @@
+{
+  "schema_version": "dual-eval-v1",
+  "capacity": 2,
+  "prefixes": [[], ["current_a"], ["advance"]],
+  "keys": {"a": "request-α", "b": "slot-b", "c": "slot-c"},
+  "pairs": [
+    {"name": "same_changed", "a": "old_a", "b": "changed_a"},
+    {"name": "capacity_pair", "a": "current_b", "b": "current_c"},
+    {"name": "request_advance", "a": "current_a", "b": "advance"},
+    {"name": "advance_request", "a": "advance", "b": "current_a"},
+    {"name": "advance_same", "a": "advance", "b": "advance"}
+  ],
+  "request_pivots": ["after_admission", "before_decision_commit", "before_reply"],
+  "advance_pivots": ["before_rotation_commit", "after_rotation_commit", "before_reply"],
+  "finishes": ["continue", "exit"],
+  "resume_orders": [[1, 2], [2, 1]],
+  "modes": ["erase_only", "cached_floor", "atomic_floor"],
+  "seeds": [
+    {"epoch": 1, "request_id": "seed-a", "content_utf8": "approved=안전 ✓\n"},
+    {"epoch": 1, "request_id": "seed-b", "content_utf8": null}
+  ],
+  "expected_per_arm": {"histories": 1080, "per_order": 540, "matched_pairs": 540}
+}
