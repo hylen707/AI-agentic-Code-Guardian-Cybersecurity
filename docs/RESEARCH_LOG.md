@@ -2,6 +2,14 @@
 
 This dated record connects research questions, executed work, evidence, and interpretation. Entries preserve what was known at the time, including failures and superseded next steps. Narrative dates use Asia/Seoul; raw artifact filenames use UTC.
 
+## 2026-12-02 — Resume order separates valid competition from retired authority
+
+**Question and prospective design.** Froze the [dual-pivot protocol](DUAL_PROTOCOL.md) and grammar at `09b13b87a2734f42811079d6c5e395e931b4ef5d` before implementation. Let both callers pause independently and compare continuation order under fixed inputs, pivot choices and finish plans. Preserve mechanism and reference sources.
+
+**Observation.** The 3,240 histories form 540 matched pairs per treatment, all with equal pre-resume state. Transactional admission satisfies 1,080/1,080 histories and 9,840 observed prefixes. Cached admission can produce busy in one order and a retired grant in the other. Capacity competition can also change final state safely; outcome differences therefore have their own measure.
+
+**Validation and next boundary.** All 608 tests passed, including 27 added regressions. Independent reconstruction, abstract-prefix checks and paired controls pass six criteria. Prior Phase 21/22 evidence verifies unchanged. Unreached slots remain in the grid; peer termination cannot release another live writer. Next: a third caller under an explicit larger grammar, or a separate joint-observation witness search. [Evidence and limits](DUAL_FINDINGS.md).
+
 ## 2026-11-23 — Sequential success leaves an observable overlap contradiction
 
 **Question and prospective design.** Froze the [Phase 22 protocol](EXPLORATION_PROTOCOL.md) and eight-template grammar at `72ec18deca46756349e3cad33a640432058f3d6b` before implementing generation and the new checker. Preserve application mechanisms and the Phase 21 reference; add a separate sequential API specification constrained by replies, invocation order and observed state.

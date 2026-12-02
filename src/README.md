@@ -127,3 +127,7 @@ Phase 18 compares the existing `restart_store.py` and `resumption_store.py` loop
 ## Phase 22: unchanged mechanisms under generated histories
 
 No application mechanism is added or modified. The generated study uses the existing recovery-retention store and Phase 21 worker/transport. A frozen grammar expands into 512 sequential and 612 declared overlap histories per arm; an independent API specification checks observable prefixes while the unchanged reference reconstructs transaction effects. New implementation lives under `experiments/`; source hashes include inherited mechanism, transport and reference dependencies. [Methods and results](../docs/EXPLORATION_FINDINGS.md).
+
+## Phase 23: two independently paused callers
+
+Application and worker sources remain unchanged. The new generated study selects one pause per caller and pairs both continuation orders. It reuses the existing retention store, worker and pipe transport; independent verification reuses the frozen transaction reference and abstract API specification. The controller skips unreachable resume slots and binds each command to its actual generation/role/input/stage. A live regression checks that terminating a busy peer does not release another caller's writer. [Contract and results](../docs/DUAL_FINDINGS.md).

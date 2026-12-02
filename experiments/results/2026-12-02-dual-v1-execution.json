@@ -1,0 +1,73 @@
+{
+  "commands": [
+    {
+      "name": "full_suite",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "output": "experiments/results/2026-12-02-dual-v1-tests.txt",
+      "started_at_utc": "2026-12-02T12:23:21.196209+00:00",
+      "elapsed_seconds": 71.064,
+      "exit_code": 0
+    },
+    {
+      "name": "dual_grid",
+      "command": [
+        "python",
+        "experiments/run_dual_comparison.py",
+        "--output",
+        "experiments/results/2026-12-02-dual-v1.jsonl.gz",
+        "--base-commit",
+        "84c0d9497bc44d45538892c3db0403ef67c74113",
+        "--freeze-commit",
+        "09b13b87a2734f42811079d6c5e395e931b4ef5d"
+      ],
+      "output": "/tmp/dual-run-log.txt",
+      "started_at_utc": "2026-12-02T12:24:32.260568+00:00",
+      "elapsed_seconds": 317.968,
+      "exit_code": 0
+    },
+    {
+      "name": "independent_verification",
+      "command": [
+        "python",
+        "experiments/verify_dual_results.py",
+        "experiments/results/2026-12-02-dual-v1.metadata.json"
+      ],
+      "output": "experiments/results/2026-12-02-dual-v1-verification.json",
+      "started_at_utc": "2026-12-02T12:29:50.228669+00:00",
+      "elapsed_seconds": 9.822,
+      "exit_code": 0
+    },
+    {
+      "name": "prior_exploration",
+      "command": [
+        "python",
+        "experiments/verify_exploration.py",
+        "experiments/results/2026-11-23-exploration-v1.metadata.json"
+      ],
+      "output": "/tmp/dual-prior-exploration.json",
+      "started_at_utc": "2026-12-02T12:30:00.050677+00:00",
+      "elapsed_seconds": 10.167,
+      "exit_code": 0
+    },
+    {
+      "name": "prior_retention",
+      "command": [
+        "python",
+        "experiments/verify_retention_results.py",
+        "experiments/results/2026-11-21-retention-v1.metadata.json"
+      ],
+      "output": "/tmp/dual-prior-retention.json",
+      "started_at_utc": "2026-12-02T12:30:10.217907+00:00",
+      "elapsed_seconds": 2.718,
+      "exit_code": 0
+    }
+  ]
+}

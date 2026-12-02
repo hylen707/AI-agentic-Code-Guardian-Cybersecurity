@@ -4,6 +4,12 @@ This record tracks implemented changes and their validation in reverse chronolog
 
 Do not record a planned feature as completed, and do not describe a test as passing unless it has actually been run and its output checked.
 
+## 2026-12-02 — Independently paused callers and paired resume order
+
+- Froze the Phase 23 protocol and grammar at `09b13b87a2734f42811079d6c5e395e931b4ef5d` before implementation. Added two-pivot generation, control and verification while retaining inherited mechanisms, worker, transport and abstract specification unchanged.
+- Retained 3,240 histories and 540 matched continuation-order pairs per treatment, with equal pre-resume states. Transactional admission satisfies all 1,080 histories and 9,840 observations. Paired analysis distinguishes unsafe cached admission from a valid capacity winner change.
+- All 608 tests passed, including 27 added regressions and live cross-caller writer checks. Six independent criteria pass; prior Phase 21/22 evidence verifies unchanged. Reached pivots, nominal exits, actual exits and per-prefix checks retain explicit limits. [Findings and reproduction](DUAL_FINDINGS.md).
+
 ## 2026-11-23 — Generated recovery histories and observable-prefix checks
 
 - Froze the Phase 22 protocol and finite grammar at `72ec18deca46756349e3cad33a640432058f3d6b` before implementation. Added generation, a controller and an abstract history checker; inherited mechanism, transport and independent reference sources remain unchanged.

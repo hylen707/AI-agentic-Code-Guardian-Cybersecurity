@@ -30,6 +30,7 @@ This document defines metrics and controls. Use the [evidence map](EVIDENCE.md) 
 | 20. Recovery-request results | Twenty-four cases, three arms; 174 processes and 36 marked exits | Original outcomes, changed intents, unjustified grants and current authority | [Request protocol](REQUEST_PROTOCOL.md) | [Request findings](REQUEST_FINDINGS.md) |
 | 21. Bounded recovery results | Thirty-two cases, three arms; 516 processes and thirty marked exits | Retired decisions/grants, current result membership, logical row bound and deliberate unavailability | [Retention protocol](RETENTION_PROTOCOL.md) | [Retention findings](RETENTION_FINDINGS.md) |
 | 22. Generated recovery histories | 512 sequential and 612 one-pivot candidates per arm; 3,672 children | Observable-prefix consistency, exact replies/state, retired admission, realized pivots and signature coverage | [Exploration protocol](EXPLORATION_PROTOCOL.md) | [Exploration findings](EXPLORATION_FINDINGS.md) |
+| 23. Independently paused callers | 1,080 candidates per treatment; 540 matched order pairs | Reached pivots, actual exits, prefix consistency, pre-resume controls and order-dependent outcomes | [Dual protocol](DUAL_PROTOCOL.md) | [Dual findings](DUAL_FINDINGS.md) |
 
 These studies develop a mechanism argument. They do not estimate a population success rate, and their denominators should not be combined. A prospective freeze prevents silent post-result changes; it does not make developer-visible cases a blind holdout.
 
@@ -158,3 +159,7 @@ The [prospectively frozen retention protocol](RETENTION_PROTOCOL.md) fixes 32 ca
 ## Phase 22: finite generation and observable-prefix consistency
 
 The [prospectively frozen exploration protocol](EXPLORATION_PROTOCOL.md) fixes an eight-template alphabet, sequential depth three and nine seed prefixes for a one-pivot two-child grammar. Retain all 3,372 records, including 216 candidates with an unreached checkpoint. Recount mechanism outcomes separately from abstract-prefix consistency; report repeated observations, realized pivots and unique signatures with their own units. [Findings and independent checks](EXPLORATION_FINDINGS.md) distinguish sequential success from overlap failures without claiming complete scheduler exploration.
+
+## Phase 23: paired two-pivot histories
+
+The [prospectively frozen dual protocol](DUAL_PROTOCOL.md) fixes three seed prefixes, five ordered pairs, three pivots per role, independent continue/exit choices and two resume orders. Preserve all 3,240 candidates, including unreachable slots. Compare 540 matched pairs per treatment only after pre-resume agreement; separate final state/answer changes from safety changes. Reuse inherited transaction and abstract-prefix checks while reporting each observation separately. [Findings and independent verification](DUAL_FINDINGS.md).
