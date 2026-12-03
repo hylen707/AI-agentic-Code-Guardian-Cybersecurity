@@ -131,3 +131,7 @@ No application mechanism is added or modified. The generated study uses the exis
 ## Phase 23: two independently paused callers
 
 Application and worker sources remain unchanged. The new generated study selects one pause per caller and pairs both continuation orders. It reuses the existing retention store, worker and pipe transport; independent verification reuses the frozen transaction reference and abstract API specification. The controller skips unreachable resume slots and binds each command to its actual generation/role/input/stage. A live regression checks that terminating a busy peer does not release another caller's writer. [Contract and results](../docs/DUAL_FINDINGS.md).
+
+## Phase 24: controlled third-caller histories
+
+No application, worker or abstract specification source changes. A new input template uses `slot-d`, owner 4 and initially observed epoch/token. The generated harness binds three inputs, starts A/B to their selected boundaries, and runs C once before/between/after requested resumes. Independent replay verifies generation 3, pending-peer counts, fixed inputs, writer ownership and matched placement controls. Per-prefix consistency is retained with its explicit limits. [Methods and results](../docs/THIRD_FINDINGS.md).

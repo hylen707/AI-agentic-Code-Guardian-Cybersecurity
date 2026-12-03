@@ -31,6 +31,7 @@ This document defines metrics and controls. Use the [evidence map](EVIDENCE.md) 
 | 21. Bounded recovery results | Thirty-two cases, three arms; 516 processes and thirty marked exits | Retired decisions/grants, current result membership, logical row bound and deliberate unavailability | [Retention protocol](RETENTION_PROTOCOL.md) | [Retention findings](RETENTION_FINDINGS.md) |
 | 22. Generated recovery histories | 512 sequential and 612 one-pivot candidates per arm; 3,672 children | Observable-prefix consistency, exact replies/state, retired admission, realized pivots and signature coverage | [Exploration protocol](EXPLORATION_PROTOCOL.md) | [Exploration findings](EXPLORATION_FINDINGS.md) |
 | 23. Independently paused callers | 1,080 candidates per treatment; 540 matched order pairs | Reached pivots, actual exits, prefix consistency, pre-resume controls and order-dependent outcomes | [Dual protocol](DUAL_PROTOCOL.md) | [Dual findings](DUAL_FINDINGS.md) |
+| 24. Controlled third caller | 864 candidates per treatment; 288 matched placement triples | Actual pending peers, fixed-input control, insertion timing, prefix consistency and publication history | [Third-caller protocol](THIRD_PROTOCOL.md) | [Third-caller findings](THIRD_FINDINGS.md) |
 
 These studies develop a mechanism argument. They do not estimate a population success rate, and their denominators should not be combined. A prospective freeze prevents silent post-result changes; it does not make developer-visible cases a blind holdout.
 
@@ -163,3 +164,7 @@ The [prospectively frozen exploration protocol](EXPLORATION_PROTOCOL.md) fixes a
 ## Phase 23: paired two-pivot histories
 
 The [prospectively frozen dual protocol](DUAL_PROTOCOL.md) fixes three seed prefixes, five ordered pairs, three pivots per role, independent continue/exit choices and two resume orders. Preserve all 3,240 candidates, including unreachable slots. Compare 540 matched pairs per treatment only after pre-resume agreement; separate final state/answer changes from safety changes. Reuse inherited transaction and abstract-prefix checks while reporting each observation separately. [Findings and independent verification](DUAL_FINDINGS.md).
+
+## Phase 24: controlled third-caller placement
+
+The [prospectively frozen third-caller protocol](THIRD_PROTOCOL.md) fixes two prefixes, three A/B pairs, two pivots per role, three finish plans, two resume orders, two C inputs and three placements. Retain all 2,592 records and 288 matched placement triples per treatment. Count actual pending peers separately from actor identities; compare inputs/control state before interpreting final-state, answer or verdict differences. [Findings and independent verification](THIRD_FINDINGS.md).

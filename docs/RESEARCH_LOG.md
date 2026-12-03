@@ -2,6 +2,14 @@
 
 This dated record connects research questions, executed work, evidence, and interpretation. Entries preserve what was known at the time, including failures and superseded next steps. Narrative dates use Asia/Seoul; raw artifact filenames use UTC.
 
+## 2026-12-03 — A third fixed call tests insertion rather than refreshed intent
+
+**Question and prospective design.** Froze the [third-caller protocol](THIRD_PROTOCOL.md) and grammar at `8b91b15881f5ffbef1d74c81eaae3f0e3692663f` before implementation. Bind A/B/C inputs once, vary C insertion over requested resume slots and retain actual pending-peer counts. Preserve application and specification sources.
+
+**Observation.** The 2,592 histories form 288 matched placement triples per treatment, with equal control state and all three inputs. Transactional admission satisfies 864/864 histories and 8,856 observed prefixes. A third retirement can invalidate cached admissions before their decisions, while a later retirement follows valid decisions. State/answer changes can also be safe capacity outcomes.
+
+**Validation and next boundary.** All 638 tests passed, including 30 new regressions. Independent replay, prefix checks and matched controls pass six criteria; previous Phase 22/23 evidence verifies unchanged. Skipped slots and real three-live overlap remain separate from nominal candidates. Next: one evolving explanation across all retained observations rather than separate per-prefix witnesses. [Evidence and limits](THIRD_FINDINGS.md).
+
 ## 2026-12-02 — Resume order separates valid competition from retired authority
 
 **Question and prospective design.** Froze the [dual-pivot protocol](DUAL_PROTOCOL.md) and grammar at `09b13b87a2734f42811079d6c5e395e931b4ef5d` before implementation. Let both callers pause independently and compare continuation order under fixed inputs, pivot choices and finish plans. Preserve mechanism and reference sources.

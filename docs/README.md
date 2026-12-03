@@ -47,6 +47,7 @@ CodeGuardian studies the continuity between an authorization decision and the ob
 | 21. Bounded recovery results | [Retention protocol](RETENTION_PROTOCOL.md); freeze before implementation | [Retention findings](RETENTION_FINDINGS.md) |
 | 22. Generated recovery histories | [Exploration protocol](EXPLORATION_PROTOCOL.md); grammar frozen before implementation | [Exploration findings](EXPLORATION_FINDINGS.md) |
 | 23. Independently paused callers | [Dual protocol](DUAL_PROTOCOL.md); grammar frozen before implementation | [Dual findings](DUAL_FINDINGS.md) |
+| 24. Controlled third caller | [Third-caller protocol](THIRD_PROTOCOL.md); grammar frozen before implementation | [Third-caller findings](THIRD_FINDINGS.md) |
 
 ## Rationale and history
 
@@ -60,7 +61,7 @@ The README is the entry point; this index owns navigation. The research statemen
 
 ## Latest prospective study
 
-[Phase 23 protocol](DUAL_PROTOCOL.md) → [independently paused caller findings](DUAL_FINDINGS.md) → [evidence and independent checking](DUAL_FINDINGS.md#verification-and-reproduction). Reached pivots, nominal exit plans, actual exits, paired outcomes and safety verdicts retain separate measures. Earlier studies retain their own contracts and evidence.
+[Phase 24 protocol](THIRD_PROTOCOL.md) → [third-caller insertion findings](THIRD_FINDINGS.md) → [evidence and independent checking](THIRD_FINDINGS.md#verification-and-reproduction). Declared candidates, actual three-live-call overlap, matched placement triples and prefix observations retain separate denominators. Earlier studies retain their own contracts and evidence.
 
 ## Follow-up pilots
 

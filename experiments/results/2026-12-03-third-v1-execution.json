@@ -1,0 +1,73 @@
+{
+  "commands": [
+    {
+      "name": "full_suite",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "output": "experiments/results/2026-12-03-third-v1-tests.txt",
+      "started_at_utc": "2026-12-03T03:02:16.165687+00:00",
+      "elapsed_seconds": 77.229,
+      "exit_code": 0
+    },
+    {
+      "name": "third_grid",
+      "command": [
+        "python",
+        "experiments/run_third_comparison.py",
+        "--output",
+        "experiments/results/2026-12-03-third-v1.jsonl.gz",
+        "--base-commit",
+        "e284b3308dfedb77f392688cfbb810f6835d9079",
+        "--freeze-commit",
+        "8b91b15881f5ffbef1d74c81eaae3f0e3692663f"
+      ],
+      "output": "/tmp/third-run-log.txt",
+      "started_at_utc": "2026-12-03T03:03:33.395014+00:00",
+      "elapsed_seconds": 370.239,
+      "exit_code": 0
+    },
+    {
+      "name": "independent_verification",
+      "command": [
+        "python",
+        "experiments/verify_third_results.py",
+        "experiments/results/2026-12-03-third-v1.metadata.json"
+      ],
+      "output": "experiments/results/2026-12-03-third-v1-verification.json",
+      "started_at_utc": "2026-12-03T03:09:43.634753+00:00",
+      "elapsed_seconds": 10.789,
+      "exit_code": 0
+    },
+    {
+      "name": "prior_dual",
+      "command": [
+        "python",
+        "experiments/verify_dual_results.py",
+        "experiments/results/2026-12-02-dual-v1.metadata.json"
+      ],
+      "output": "/tmp/third-prior-dual.json",
+      "started_at_utc": "2026-12-03T03:09:54.424154+00:00",
+      "elapsed_seconds": 10.805,
+      "exit_code": 0
+    },
+    {
+      "name": "prior_exploration",
+      "command": [
+        "python",
+        "experiments/verify_exploration.py",
+        "experiments/results/2026-11-23-exploration-v1.metadata.json"
+      ],
+      "output": "/tmp/third-prior-exploration.json",
+      "started_at_utc": "2026-12-03T03:10:05.229596+00:00",
+      "elapsed_seconds": 9.818,
+      "exit_code": 0
+    }
+  ]
+}

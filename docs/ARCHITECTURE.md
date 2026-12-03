@@ -232,3 +232,7 @@ The application and transport are unchanged. `experiments/generate_histories.py`
 ## Phase 23: independently paused callers
 
 `generate_dual.py` pairs A→B and B→A with fixed inputs, pivots and finish choices. `run_dual_comparison.py` starts both existing workers to their boundaries, then resumes only live pauses in the selected order. `verify_dual_results.py` independently rebuilds this plan, reuses the unchanged transaction reference and abstract prefix checker, and matches pre-resume snapshots before comparing application states, caller answers and verdicts. No mechanism or worker changes. A peer exit releases only its own writer; a captured busy answer remains an observation even if the writer later exits. [Methods and evidence](DUAL_FINDINGS.md).
+
+## Phase 24: a bound third input at controlled insertion points
+
+`generate_third.py` fixes A/B/C inputs before either initial caller starts and varies C placement over requested resume slots. `run_third_comparison.py` uses existing generation-3 worker/transport support, records pending A/B peers at C invocation and resumes only reached pivots. `verify_third_results.py` independently regenerates the adaptive plan, replays all three actors and matches control state/inputs across three placements. The `current_d` template adds only key `slot-d`, owner 4 and initially observed epoch/token. Application and abstract specification sources are unchanged. [Contract and evidence](THIRD_FINDINGS.md).

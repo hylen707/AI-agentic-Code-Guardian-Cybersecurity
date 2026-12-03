@@ -4,6 +4,12 @@ This record tracks implemented changes and their validation in reverse chronolog
 
 Do not record a planned feature as completed, and do not describe a test as passing unless it has actually been run and its output checked.
 
+## 2026-12-03 — Controlled third-caller insertion
+
+- Froze the Phase 24 protocol and grammar at `8b91b15881f5ffbef1d74c81eaae3f0e3692663f` before implementation. Added third-caller generation, control and verification while preserving inherited mechanism, worker, transport and specification sources.
+- Retained 2,592 histories and 288 matched placement triples per treatment. All three inputs are bound before A starts; C runs before/between/after requested resumes. Transactional admission satisfies all 864 histories and 8,856 observed prefixes. Actual pending peers and outcome/verdict differences have separate counts.
+- All 638 tests passed, including 30 new regressions. Six independent criteria pass and prior Phase 22/23 evidence verifies unchanged. Source/raw/freeze identities, generation-3 actions, unmatched evidence and failure retention are checked. [Findings and reproduction](THIRD_FINDINGS.md).
+
 ## 2026-12-02 — Independently paused callers and paired resume order
 
 - Froze the Phase 23 protocol and grammar at `09b13b87a2734f42811079d6c5e395e931b4ef5d` before implementation. Added two-pivot generation, control and verification while retaining inherited mechanisms, worker, transport and abstract specification unchanged.
