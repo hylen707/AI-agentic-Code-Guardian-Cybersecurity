@@ -1,0 +1,1913 @@
+{
+  "schema_version": "joint-controls-v1",
+  "controls": [
+    {
+      "id": "empty",
+      "description": "No calls or effects.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "pending_then_recorded",
+      "description": "Visible pending grant retains its actual producer reply.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 4,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producer_a_resolved",
+      "description": "Two identical pending callers; A is later the recorded producer.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 3,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 2,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 7,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 6,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 2,
+              "end": 5,
+              "answer": {
+                "status": "replayed",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producer_b_resolved",
+      "description": "Two identical pending callers; B is later the recorded producer.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 3,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 2,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 7,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 6,
+              "answer": {
+                "status": "replayed",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 2,
+              "end": 5,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "producer_swap",
+      "description": "A effect is visible before B is invoked, but later replies assign production to B.",
+      "expected_local": true,
+      "expected_joint": false,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 7,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 6,
+              "answer": {
+                "status": "replayed",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 3,
+              "end": 5,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "forgotten_effect",
+      "description": "A visible pending effect disappears after its caller exits without replying.",
+      "expected_local": true,
+      "expected_joint": false,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 4,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "late_replay",
+      "description": "A historical no-effect lookup can precede retirement and reply afterward.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 3,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "R",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 4,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 8,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "R",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 4,
+              "end": null,
+              "answer": null
+            },
+            {
+              "id": "E",
+              "role": "advance",
+              "request": {
+                "expected_epoch": 1
+              },
+              "start": 6,
+              "end": 7,
+              "answer": {
+                "status": "advanced",
+                "previous_epoch": 1,
+                "active_recovery_epoch": 2,
+                "removed_receipts": 1
+              }
+            }
+          ],
+          "state": {
+            "floor": 2,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 10,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "R",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 4,
+              "end": 9,
+              "answer": {
+                "status": "replayed",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "E",
+              "role": "advance",
+              "request": {
+                "expected_epoch": 1
+              },
+              "start": 6,
+              "end": 7,
+              "answer": {
+                "status": "advanced",
+                "previous_epoch": 1,
+                "active_recovery_epoch": 2,
+                "removed_receipts": 1
+              }
+            }
+          ],
+          "state": {
+            "floor": 2,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "delayed_busy",
+      "description": "A pending call remains effect-free and later delivers busy after another grant.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "expected_token": 1,
+                "owner": 3
+              },
+              "start": 3,
+              "end": 4,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 3,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 3,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 3,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "expected_token": 1,
+                "owner": 3,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 3,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 7,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 6,
+              "answer": {
+                "status": "busy",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "sqlite_errorcode": 5
+              }
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "expected_token": 1,
+                "owner": 3
+              },
+              "start": 3,
+              "end": 4,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 3,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 3,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 3,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "slot-b",
+                "expected_token": 1,
+                "owner": 3,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 3,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "crash_without_effect",
+      "description": "A no-reply call may be omitted when no effect is visible.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 4,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "crash_with_effect",
+      "description": "A no-reply call keeps its already-visible committed effect.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 2,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": null,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 5,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 4,
+              "answer": null
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "invalid_first_reply",
+      "description": "An unseen first request cannot already be a replay.",
+      "expected_local": false,
+      "expected_joint": false,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 3,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "replayed",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "changed_intent",
+      "description": "The existing logical request rejects changed typed inputs.",
+      "expected_local": true,
+      "expected_joint": true,
+      "observations": [
+        {
+          "time": 0,
+          "history": [],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 1,
+              "token": 1
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              }
+            ],
+            "results": []
+          }
+        },
+        {
+          "time": 3,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": 6,
+          "history": [
+            {
+              "id": "A",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2
+              },
+              "start": 1,
+              "end": 2,
+              "answer": {
+                "status": "recorded",
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "role": "replace",
+              "request": {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 2,
+                "owner": 3
+              },
+              "start": 4,
+              "end": 5,
+              "answer": {
+                "status": "request_conflict",
+                "recovery_epoch": 1,
+                "request_id": "request-α"
+              }
+            }
+          ],
+          "state": {
+            "floor": 1,
+            "lease": {
+              "owner": 2,
+              "token": 2
+            },
+            "target": 1,
+            "grants": [
+              {
+                "token": 1,
+                "owner": 1,
+                "previous": 0
+              },
+              {
+                "token": 2,
+                "owner": 2,
+                "previous": 1
+              }
+            ],
+            "results": [
+              {
+                "recovery_epoch": 1,
+                "request_id": "request-α",
+                "expected_token": 1,
+                "owner": 2,
+                "outcome": {
+                  "status": "reclaimed",
+                  "lease": {
+                    "owner": 2,
+                    "token": 2
+                  },
+                  "previous": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
