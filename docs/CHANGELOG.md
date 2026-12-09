@@ -4,6 +4,12 @@ This record tracks implemented changes and their validation in reverse chronolog
 
 Do not record a planned feature as completed, and do not describe a test as passing unless it has actually been run and its output checked.
 
+## 2026-12-07 — Joint observation witnesses on retained evidence
+
+- Froze the Phase 25 analytical protocol, pinned corpus manifest and twelve abstract controls at `3c868f988ab2007ec5c610e58e22d9cd5ce1b088` before implementing the new algorithms. Preserved inherited mechanism, worker, transport, verifier/specification and raw evidence bytes.
+- Reanalyzed 5,832 known Phase 23/24 histories without adding mechanism executions. Added an evolving frontier, independent full-order/cut oracle and certificate replay. Transactional admission has 1,944/1,944 joint witnesses; all 5,160 positive histories have valid certificates. No additional retained failures; both planned synthetic local/joint gaps are detected.
+- All 671 tests passed, including 33 new regressions. All six analytical criteria pass, both original corpora revalidate, and every retained history/control has algorithm agreement. [Findings and reproduction](JOINT_FINDINGS.md).
+
 ## 2026-12-03 — Controlled third-caller insertion
 
 - Froze the Phase 24 protocol and grammar at `8b91b15881f5ffbef1d74c81eaae3f0e3692663f` before implementation. Added third-caller generation, control and verification while preserving inherited mechanism, worker, transport and specification sources.

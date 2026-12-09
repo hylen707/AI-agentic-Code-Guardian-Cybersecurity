@@ -48,6 +48,7 @@ CodeGuardian studies the continuity between an authorization decision and the ob
 | 22. Generated recovery histories | [Exploration protocol](EXPLORATION_PROTOCOL.md); grammar frozen before implementation | [Exploration findings](EXPLORATION_FINDINGS.md) |
 | 23. Independently paused callers | [Dual protocol](DUAL_PROTOCOL.md); grammar frozen before implementation | [Dual findings](DUAL_FINDINGS.md) |
 | 24. Controlled third caller | [Third-caller protocol](THIRD_PROTOCOL.md); grammar frozen before implementation | [Third-caller findings](THIRD_FINDINGS.md) |
+| 25. Joint observation witnesses | [Joint-analysis protocol](JOINT_PROTOCOL.md); analysis and controls frozen before implementation | [Joint-analysis findings](JOINT_FINDINGS.md) |
 
 ## Rationale and history
 
@@ -59,9 +60,9 @@ CodeGuardian studies the continuity between an authorization decision and the ob
 
 The README is the entry point; this index owns navigation. The research statement owns the argument, the experiment guide owns execution instructions, and the evidence map owns cross-study artifact lookup. Frozen protocols, measured manifests, and raw evidence retain their historical contents. A later finding refines a claim through a new record rather than silently changing an earlier result.
 
-## Latest prospective study
+## Latest prospective analysis
 
-[Phase 24 protocol](THIRD_PROTOCOL.md) → [third-caller insertion findings](THIRD_FINDINGS.md) → [evidence and independent checking](THIRD_FINDINGS.md#verification-and-reproduction). Declared candidates, actual three-live-call overlap, matched placement triples and prefix observations retain separate denominators. Earlier studies retain their own contracts and evidence.
+[Phase 25 analytical protocol](JOINT_PROTOCOL.md) → [one-witness findings](JOINT_FINDINGS.md) → [evidence and independent checking](JOINT_FINDINGS.md#verification-and-reproduction). This reuses pinned Phase 23/24 histories and does not add live-process execution counts. Separate observation checks, whole-history verdicts and synthetic contradiction controls retain distinct meanings. Earlier studies retain their own contracts and evidence.
 
 ## Follow-up pilots
 

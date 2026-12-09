@@ -1,0 +1,47 @@
+{
+  "scope": "Phase 25 tests and read-only reanalysis of retained Phase 23/24 evidence",
+  "steps": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-12-07T15:19:06.344335+00:00",
+      "elapsed_seconds": 83.99,
+      "exit_code": 0,
+      "log": "experiments/results/2026-12-07-joint-v1-tests.txt"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/run_joint_analysis.py",
+        "--output",
+        "experiments/results/2026-12-07-joint-v1.jsonl.gz",
+        "--base-commit",
+        "508ab38dc8d3b88c039f43d92bc5a39047ba1283",
+        "--freeze-commit",
+        "3c868f988ab2007ec5c610e58e22d9cd5ce1b088"
+      ],
+      "started_at_utc": "2026-12-07T15:20:30.334474+00:00",
+      "elapsed_seconds": 65.095,
+      "exit_code": 0,
+      "log": "/tmp/joint-run-log.txt"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/verify_joint_results.py",
+        "experiments/results/2026-12-07-joint-v1.metadata.json"
+      ],
+      "started_at_utc": "2026-12-07T15:21:35.430097+00:00",
+      "elapsed_seconds": 67.237,
+      "exit_code": 0,
+      "log": "experiments/results/2026-12-07-joint-v1-verification.json"
+    }
+  ]
+}

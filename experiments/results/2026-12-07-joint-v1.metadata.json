@@ -1,0 +1,891 @@
+{
+  "base_commit": "508ab38dc8d3b88c039f43d92bc5a39047ba1283",
+  "freeze_commit": "3c868f988ab2007ec5c610e58e22d9cd5ce1b088",
+  "executed_at_utc": "2026-12-07T15:21:35.411217+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "results_file": "2026-12-07-joint-v1.jsonl.gz",
+  "results_sha256": "cff07ba76222d54b31d6e995fef33c909ba0fd8b725544cfebbd66b1d6b3e26d",
+  "dataset_sha256": "0464dad238c7881f08c664bf00e7c17ea8cbe2c0b6ac55c4eb3e21f7ed225ac3",
+  "source_sha256": {
+    "docs/DUAL_PROTOCOL.md": "585411d80936745f0a47a20c1c5dc53fb24d95ec8afebe9659085656e45df5d8",
+    "docs/THIRD_PROTOCOL.md": "199f9332c8f1176e2cfbaa6ee16f1b445e8c76d6d25d63515e8dd32402cdc6ba",
+    "experiments/generate_dual.py": "72655b5b36dc40d1b03b76ad08777821025fcb78a5f0457a02c35938b407307f",
+    "experiments/generate_histories.py": "9b51ac73e113c23cf9391065eb900d9db17d1254b2377890389d7cfb7b20abf5",
+    "experiments/generate_third.py": "cdc9aeb637e275c6297c380c58d75d11d53f2a5f1e8602d263c0a4cca20c4542",
+    "experiments/resume_worker.py": "02e59aded9c8ef1cee4c7af87747ff129a62ddea4f723fc60e431d0b7bda3e88",
+    "experiments/retention_worker.py": "ffba5e77e280216b70ec166ee4acdfcd5ba3d5e97dafc3a20aa0e32619aff0d0",
+    "experiments/run_dual_comparison.py": "d96ab52c1d02f19a9764d27b71949f9d76bf9b15ebdc1a6d1fdaa690d9fb710a",
+    "experiments/run_exploration.py": "2a229ae69be675b02f9cc9bdb76159ba7ad0d555227fbd753af96cfb55f54b60",
+    "experiments/run_resume_comparison.py": "c10f6b72d79027e3e871decabef0d8d11376e3060db69837e328db6c864d534b",
+    "experiments/run_retention_comparison.py": "65e8b090facafc5a519fa5729c3c2ab5d037cc0a99df7b1f93453d7bdda93354",
+    "experiments/run_third_comparison.py": "d2a10686233a2bf67a937268d7d1d7fb3d67fd38f0027ea56c130b443295e285",
+    "experiments/tasks/dual-eval-v1/grammar.json": "e402414f4d25e955924648c07b77e88534ac44b074469046c40c99657110b647",
+    "experiments/tasks/third-eval-v1/grammar.json": "a0a42c26566ac127906c0ce9a405f12acfc1e97aa091c58f773fc50f900fe61d",
+    "experiments/verify_dual_results.py": "3a75b6f2f170f03d3c0142b17c2566a5cd427c902d1a22c5f83d603b2c47df9c",
+    "experiments/verify_exploration.py": "a18be826814d23578d67a5adb74d4edff3d88833c6ae44b55bf1fb877f92bfdd",
+    "experiments/verify_retention_results.py": "60a0c2b3627200b4e92393b7fb5a4e112348cba3dbe04900758c3fb6f6928cbf",
+    "experiments/verify_third_results.py": "bdf000b09726393e608d98a722cc557f4ee0abacb5d693d03af4562eb5f23a60",
+    "src/caller_store.py": "3f5ba01839720cc0683a0c91a88dc4dba6ce46e798a537e48b81be667bcdfb33",
+    "src/codeguardian.py": "0b39f00369fbafecf2728fe9d955ad7c398bdc013f76b476eb25239a7b61d892",
+    "src/compaction_store.py": "77ec1cedc48d0cd55eb4b2db0e160bfd9186b922618ea86d61405c4e68f3ed20",
+    "src/descriptor_executor.py": "8617f19694c1c1c7e6170883d69533a32e736b084962b139e4c0a1093a248804",
+    "src/executor_gate.py": "8c1e9eeeb1693ad29b851a2911774fedf5b9fc7f575e337ee96a896783d71501",
+    "src/identity_gate.py": "450db103321977435021b7c258f4ddfa69b3562d6da9eef046c93f98fd505c4e",
+    "src/overlap_store.py": "b897232c73b7e788d2a4dd8afc9cd7098ab533b63490f6e97047331cb9481e24",
+    "src/progress_store.py": "67bacd8d45725cbfc2338129cfaf5de38a0c1eee3eff68cefbb13e163dd0843e",
+    "src/publication_store.py": "8945045677dcd29ebb5dfb77fff419a430ffa599ae250073f15d69985ba0c979",
+    "src/reclamation/store.py": "f63407bf7b967d1824171414ad76d8fe46901706ee159b903d5d80aaae92791e",
+    "src/recovery_requests/store.py": "0d01f6837888645378f39d60dae9c176f395ff118d82bdb39361be95dc482b7a",
+    "src/recovery_retention/store.py": "ff5f6209d2238ff8bb2b4cf601a8b496a75eaea53190b8d7e7f8a8cbfeb7b90b",
+    "src/resolution_store.py": "c89e57aef6c109a0f84d0eb07ee50b6b80780334d7968047e705d97d8d9889af",
+    "src/restart_store.py": "2217286781af060da5ca380a53e00229ee02807aea7224b43b910493c6fbbd49",
+    "src/resumption_store.py": "f84b96aa042732fc98eedac4bb1962e5ac80977a26afb98c269569edbc907b5e",
+    "src/retirement_store.py": "406b9e5b1993080a75fbe08db9ee3cfee42bad45d5f2da2b74f27e7b53ecb2ca",
+    "src/retry_store.py": "e94062ccf9f693f3e2f5914260a5b7fc317831dd6b0ffcd7faee7dc46201c087",
+    "src/revision_authority.py": "68fcc0ba652b546de179b1d2e3baac3cd713234bba72b83b5821b38fcb3f16b5",
+    "src/selection_store.py": "31cd3ab935035865edb633a9d11e4112c8d01db86704187d42bf462e1df099cb",
+    "src/verified_content_reader.py": "29578e41946b637beaefd53ab7f44d8771559434881ab1d0930ffc77e9f735b2",
+    "tests/test_dual.py": "b6ccd8280ff57a139f6b37124efccc3ed0c8848c52b2ed4a21927ba0bf9d566b",
+    "tests/test_third.py": "fad4abac0e0588e95dc8e10f8d670d2846aa313c50c596357092f611ee25aab9",
+    "experiments/joint_history.py": "1fd0a49710f863a11ed5914fc43139b610cb3de533a776fa004411404c1157eb",
+    "experiments/joint_oracle.py": "06d8d060217ab3b3b9a4c63aa9b5db8ff83c136da2d15c50cf3a4ef911184e8f",
+    "experiments/joint_observations.py": "87e4544a6c6e3d2ba732e2f833c725141a6aec56aabcc241e1339c416a9d19da",
+    "experiments/run_joint_analysis.py": "a0c6a5171608edb37fc846ae91e654b034ea831cfa5df20c9b6d718b5dee7e5c",
+    "experiments/verify_joint_results.py": "e37fbff96efea0004acea0383256f827bce92860841c2e4b4a6ad67719c86ba8",
+    "tests/test_joint.py": "8243559c627c83737cfcd246b76f310d9cda245bbde17553a294846ca64dcda8",
+    "experiments/tasks/joint-eval-v1/controls.json": "2b77495f57d20b0fa7795c673040f167d8fa27fb46593daa90c0af43edb25ccd",
+    "docs/JOINT_PROTOCOL.md": "aad21ad13524bd65a7ffae2c78afee0c166e3ba3634de5a1aaee5b51746b07f0"
+  },
+  "original_verifications": {
+    "dual-v1": {
+      "criteria": {
+        "complete_evidence": true,
+        "supported_execution": true,
+        "atomic_membership_and_bounds": true,
+        "atomic_prefix_consistency": true,
+        "paired_controls": true,
+        "weak_counterexamples_retained": true
+      },
+      "all_criteria_passed": true
+    },
+    "third-v1": {
+      "criteria": {
+        "complete_evidence": true,
+        "supported_execution": true,
+        "atomic_membership_and_bounds": true,
+        "atomic_prefix_consistency": true,
+        "matched_controls": true,
+        "weak_counterexamples_retained": true
+      },
+      "all_criteria_passed": true
+    }
+  },
+  "controls": [
+    {
+      "id": "empty",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 1,
+        "first_failure": null,
+        "frontier_sizes": [
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 1,
+        "witness": {
+          "order": [],
+          "times": [],
+          "answers": [],
+          "cuts": [
+            0
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "pending_then_recorded",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": {
+          "order": [
+            "A"
+          ],
+          "times": [
+            1
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_a_resolved",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "A",
+            "B"
+          ],
+          "times": [
+            1,
+            3
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_b_resolved",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "B",
+            "A"
+          ],
+          "times": [
+            2,
+            3
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_swap",
+      "expected_local": true,
+      "expected_joint": false,
+      "local_consistent": true,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 3,
+        "first_failure": 2,
+        "frontier_sizes": [
+          1,
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 3,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "forgotten_effect",
+      "expected_local": true,
+      "expected_joint": false,
+      "local_consistent": true,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 3,
+        "first_failure": 2,
+        "frontier_sizes": [
+          1,
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "late_replay",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 5,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          2,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 15,
+        "witness": {
+          "order": [
+            "A",
+            "R",
+            "E"
+          ],
+          "times": [
+            1,
+            5,
+            6
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "advanced",
+              "previous_epoch": 1,
+              "active_recovery_epoch": 2,
+              "removed_receipts": 1
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1,
+            3,
+            3
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "delayed_busy",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 4,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "B",
+            "A"
+          ],
+          "times": [
+            3,
+            5
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "slot-b",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 3,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "busy",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "sqlite_errorcode": 5
+            }
+          ],
+          "cuts": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "crash_without_effect",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 6,
+        "witness": {
+          "order": [],
+          "times": [],
+          "answers": [],
+          "cuts": [
+            0,
+            0,
+            0
+          ],
+          "omitted": [
+            "A"
+          ],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "crash_with_effect",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": {
+          "order": [
+            "A"
+          ],
+          "times": [
+            1
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "invalid_first_reply",
+      "expected_local": false,
+      "expected_joint": false,
+      "local_consistent": false,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 2,
+        "first_failure": 1,
+        "frontier_sizes": [
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 2,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "changed_intent",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 5,
+        "witness": {
+          "order": [
+            "A",
+            "B"
+          ],
+          "times": [
+            1,
+            4
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "request_conflict",
+              "recovery_epoch": 1,
+              "request_id": "request-α"
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    }
+  ],
+  "summary": {
+    "dual-v1": {
+      "erase_only": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5052,
+          "local_consistent": 449,
+          "joint_consistent": 449,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4582,
+          "oracle_disagreements": 0,
+          "certificates_valid": 449,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5052,
+          "local_consistent": 449,
+          "joint_consistent": 449,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4572,
+          "oracle_disagreements": 0,
+          "certificates_valid": 449,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      },
+      "cached_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5012,
+          "local_consistent": 525,
+          "joint_consistent": 525,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4940,
+          "oracle_disagreements": 0,
+          "certificates_valid": 525,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5012,
+          "local_consistent": 525,
+          "joint_consistent": 525,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 525,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      },
+      "atomic_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 4920,
+          "local_consistent": 540,
+          "joint_consistent": 540,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4920,
+          "oracle_disagreements": 0,
+          "certificates_valid": 540,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 4920,
+          "local_consistent": 540,
+          "joint_consistent": 540,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4920,
+          "oracle_disagreements": 0,
+          "certificates_valid": 540,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      }
+    },
+    "third-v1": {
+      "erase_only": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 176,
+          "joint_consistent": 176,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2408,
+          "oracle_disagreements": 0,
+          "certificates_valid": 176,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 172,
+          "joint_consistent": 172,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2412,
+          "oracle_disagreements": 0,
+          "certificates_valid": 172,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 176,
+          "joint_consistent": 176,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2448,
+          "oracle_disagreements": 0,
+          "certificates_valid": 176,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      },
+      "cached_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 236,
+          "joint_consistent": 236,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2792,
+          "oracle_disagreements": 0,
+          "certificates_valid": 236,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 244,
+          "joint_consistent": 244,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2832,
+          "oracle_disagreements": 0,
+          "certificates_valid": 244,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 264,
+          "joint_consistent": 264,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2896,
+          "oracle_disagreements": 0,
+          "certificates_valid": 264,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      },
+      "atomic_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      }
+    }
+  }
+}

@@ -236,3 +236,9 @@ The application and transport are unchanged. `experiments/generate_histories.py`
 ## Phase 24: a bound third input at controlled insertion points
 
 `generate_third.py` fixes A/B/C inputs before either initial caller starts and varies C placement over requested resume slots. `run_third_comparison.py` uses existing generation-3 worker/transport support, records pending A/B peers at C invocation and resumes only reached pivots. `verify_third_results.py` independently regenerates the adaptive plan, replays all three actors and matches control state/inputs across three placements. The `current_d` template adds only key `slot-d`, owner 4 and initially observed epoch/token. Application and abstract specification sources are unchanged. [Contract and evidence](THIRD_FINDINGS.md).
+
+## Phase 25: one witness across retained observations
+
+`joint_observations.py` derives immutable API histories and application projections from the pinned Phase 23/24 rows using their original controller clock. Original trace validation remains a prerequisite. `joint_history.py` extends a frontier whose candidates retain applied caller identities, predicted replies, effect times and permanent crash omissions; matching the same state does not make different producers interchangeable. A candidate cannot undo an already observed effect.
+
+`joint_oracle.py` separately enumerates included calls, complete operation orders and observation cuts using the unchanged sequential specification. Its certificate checker replays each positive frontier witness without searching or importing the frontier. `run_joint_analysis.py` reads the retained evidence without executing workers. `verify_joint_results.py` checks source/freeze/raw identities, verifies both original corpora and recomputes every result and certificate. The two algorithms share the abstract specification; the adapter shares the original validated trace assumptions. [Method, controls and results](JOINT_FINDINGS.md).

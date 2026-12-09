@@ -1,6 +1,6 @@
 # Study map and evaluation standards
 
-**Status:** living overview through Phase 17, 2026-11-11 (Asia/Seoul). Frozen protocols govern their respective runs.
+**Status:** living overview through Phase 25, 2026-12-07 (Asia/Seoul). Frozen protocols govern their respective runs and analyses.
 
 This document defines metrics and controls. Use the [evidence map](EVIDENCE.md) for per-study counts and raw artifacts, the [experiment guide](../experiments/README.md) for commands, and [threat model and limits](LIMITATIONS.md) for assumptions and validity threats.
 
@@ -32,6 +32,7 @@ This document defines metrics and controls. Use the [evidence map](EVIDENCE.md) 
 | 22. Generated recovery histories | 512 sequential and 612 one-pivot candidates per arm; 3,672 children | Observable-prefix consistency, exact replies/state, retired admission, realized pivots and signature coverage | [Exploration protocol](EXPLORATION_PROTOCOL.md) | [Exploration findings](EXPLORATION_FINDINGS.md) |
 | 23. Independently paused callers | 1,080 candidates per treatment; 540 matched order pairs | Reached pivots, actual exits, prefix consistency, pre-resume controls and order-dependent outcomes | [Dual protocol](DUAL_PROTOCOL.md) | [Dual findings](DUAL_FINDINGS.md) |
 | 24. Controlled third caller | 864 candidates per treatment; 288 matched placement triples | Actual pending peers, fixed-input control, insertion timing, prefix consistency and publication history | [Third-caller protocol](THIRD_PROTOCOL.md) | [Third-caller findings](THIRD_FINDINGS.md) |
+| 25. Joint observation witnesses | 5,832 retained histories; twelve separate abstract controls | One evolving explanation, independent full-order/cut agreement and positive certificate replay | [Joint-analysis protocol](JOINT_PROTOCOL.md) | [Joint-analysis findings](JOINT_FINDINGS.md) |
 
 These studies develop a mechanism argument. They do not estimate a population success rate, and their denominators should not be combined. A prospective freeze prevents silent post-result changes; it does not make developer-visible cases a blind holdout.
 
@@ -168,3 +169,7 @@ The [prospectively frozen dual protocol](DUAL_PROTOCOL.md) fixes three seed pref
 ## Phase 24: controlled third-caller placement
 
 The [prospectively frozen third-caller protocol](THIRD_PROTOCOL.md) fixes two prefixes, three A/B pairs, two pivots per role, three finish plans, two resume orders, two C inputs and three placements. Retain all 2,592 records and 288 matched placement triples per treatment. Count actual pending peers separately from actor identities; compare inputs/control state before interpreting final-state, answer or verdict differences. [Findings and independent verification](THIRD_FINDINGS.md).
+
+## Phase 25: one evolving observation witness
+
+The [prospectively frozen analytical protocol](JOINT_PROTOCOL.md) binds the already known Phase 23/24 corpora, not a new execution dataset. Preserve all 5,832 records and original local verdicts; check one evolving witness for every observation in each history. Require agreement with an independent full-order/cut enumeration and replay certificates for every positive joint verdict. Twelve synthetic controls include two planned local-pass/joint-fail contradictions and remain outside mechanism outcome denominators. Report retained observations separately from observations processed before an exhausted frontier. [Results, controls and reproducibility](JOINT_FINDINGS.md).

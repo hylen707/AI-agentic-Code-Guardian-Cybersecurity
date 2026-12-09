@@ -2,6 +2,14 @@
 
 This dated record connects research questions, executed work, evidence, and interpretation. Entries preserve what was known at the time, including failures and superseded next steps. Narrative dates use Asia/Seoul; raw artifact filenames use UTC.
 
+## 2026-12-07 — Separate snapshot explanations must preserve earlier effects
+
+**Question and prospective design.** Froze the [joint analytical protocol](JOINT_PROTOCOL.md), pinned Phase 23/24 corpus manifest and twelve abstract controls at `3c868f988ab2007ec5c610e58e22d9cd5ce1b088` before the new checker existed. Earlier datasets and outcomes were known. Require one evolving witness, a separate complete-order/cut oracle and positive certificate replay, preserving all inherited source and evidence bytes.
+
+**Observation.** All 5,832 retained histories were analyzed; the algorithms agree on every history and control. Transactional admission has 1,944/1,944 joint witnesses. No previously passing retained history becomes inconsistent. Both deliberately contradictory local-pass controls are rejected: an already visible effect cannot change producer or disappear after its caller exits. These are abstract controls, not new application failures.
+
+**Validation and next boundary.** All 671 tests passed, including 33 new regressions. Every one of the 5,160 positive histories has a valid replayed certificate; all six analytical criteria and both original corpus verifications pass. This adds no mechanism execution count. The algorithms share a sequential specification and observer assumptions. Next: specify and independently test an external trace/observation contract before increasing bounds. [Evidence and limits](JOINT_FINDINGS.md).
+
 ## 2026-12-03 — A third fixed call tests insertion rather than refreshed intent
 
 **Question and prospective design.** Froze the [third-caller protocol](THIRD_PROTOCOL.md) and grammar at `8b91b15881f5ffbef1d74c81eaae3f0e3692663f` before implementation. Bind A/B/C inputs once, vary C insertion over requested resume slots and retain actual pending-peer counts. Preserve application and specification sources.

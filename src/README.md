@@ -135,3 +135,7 @@ Application and worker sources remain unchanged. The new generated study selects
 ## Phase 24: controlled third-caller histories
 
 No application, worker or abstract specification source changes. A new input template uses `slot-d`, owner 4 and initially observed epoch/token. The generated harness binds three inputs, starts A/B to their selected boundaries, and runs C once before/between/after requested resumes. Independent replay verifies generation 3, pending-peer counts, fixed inputs, writer ownership and matched placement controls. Per-prefix consistency is retained with its explicit limits. [Methods and results](../docs/THIRD_FINDINGS.md).
+
+## Phase 25: analysis without mechanism changes
+
+Application, worker, transport and earlier verifier/specification sources remain byte-identical. New modules under `experiments/` adapt the retained Phase 23/24 evidence, maintain one evolving witness across all observations, compare a separate full-order/cut oracle and replay positive certificates. The analysis never imports a mechanism or worker to obtain its verdict. Synthetic contradiction controls remain separate from retained application histories. [Method and evidence](../docs/JOINT_FINDINGS.md).

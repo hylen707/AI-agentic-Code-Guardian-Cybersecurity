@@ -1,0 +1,843 @@
+{
+  "summary": {
+    "dual-v1": {
+      "erase_only": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5052,
+          "local_consistent": 449,
+          "joint_consistent": 449,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4582,
+          "oracle_disagreements": 0,
+          "certificates_valid": 449,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5052,
+          "local_consistent": 449,
+          "joint_consistent": 449,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4572,
+          "oracle_disagreements": 0,
+          "certificates_valid": 449,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      },
+      "cached_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5012,
+          "local_consistent": 525,
+          "joint_consistent": 525,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4940,
+          "oracle_disagreements": 0,
+          "certificates_valid": 525,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 5012,
+          "local_consistent": 525,
+          "joint_consistent": 525,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 525,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      },
+      "atomic_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 4920,
+          "local_consistent": 540,
+          "joint_consistent": 540,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4920,
+          "oracle_disagreements": 0,
+          "certificates_valid": 540,
+          "certificate_failures": 0,
+          "peak_frontier": 17
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 4920,
+          "local_consistent": 540,
+          "joint_consistent": 540,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 4920,
+          "oracle_disagreements": 0,
+          "certificates_valid": 540,
+          "certificate_failures": 0,
+          "peak_frontier": 16
+        }
+      }
+    },
+    "third-v1": {
+      "erase_only": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 176,
+          "joint_consistent": 176,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2408,
+          "oracle_disagreements": 0,
+          "certificates_valid": 176,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 172,
+          "joint_consistent": 172,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2412,
+          "oracle_disagreements": 0,
+          "certificates_valid": 172,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 176,
+          "joint_consistent": 176,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2448,
+          "oracle_disagreements": 0,
+          "certificates_valid": 176,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      },
+      "cached_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 236,
+          "joint_consistent": 236,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2792,
+          "oracle_disagreements": 0,
+          "certificates_valid": 236,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 244,
+          "joint_consistent": 244,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2832,
+          "oracle_disagreements": 0,
+          "certificates_valid": 244,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 3024,
+          "local_consistent": 264,
+          "joint_consistent": 264,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2896,
+          "oracle_disagreements": 0,
+          "certificates_valid": 264,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      },
+      "atomic_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 8
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 9
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "observations": 2952,
+          "local_consistent": 288,
+          "joint_consistent": 288,
+          "local_pass_joint_fail": 0,
+          "joint_pass_local_fail": 0,
+          "joint_processed_observations": 2952,
+          "oracle_disagreements": 0,
+          "certificates_valid": 288,
+          "certificate_failures": 0,
+          "peak_frontier": 6
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "id": "empty",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 1,
+        "first_failure": null,
+        "frontier_sizes": [
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 1,
+        "witness": {
+          "order": [],
+          "times": [],
+          "answers": [],
+          "cuts": [
+            0
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "pending_then_recorded",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": {
+          "order": [
+            "A"
+          ],
+          "times": [
+            1
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_a_resolved",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "A",
+            "B"
+          ],
+          "times": [
+            1,
+            3
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_b_resolved",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "B",
+            "A"
+          ],
+          "times": [
+            2,
+            3
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "producer_swap",
+      "expected_local": true,
+      "expected_joint": false,
+      "local_consistent": true,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 3,
+        "first_failure": 2,
+        "frontier_sizes": [
+          1,
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 3,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "forgotten_effect",
+      "expected_local": true,
+      "expected_joint": false,
+      "local_consistent": true,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 3,
+        "first_failure": 2,
+        "frontier_sizes": [
+          1,
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "late_replay",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 5,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          2,
+          4,
+          2
+        ],
+        "peak_frontier": 4,
+        "expanded_candidates": 15,
+        "witness": {
+          "order": [
+            "A",
+            "R",
+            "E"
+          ],
+          "times": [
+            1,
+            5,
+            6
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "replayed",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "advanced",
+              "previous_epoch": 1,
+              "active_recovery_epoch": 2,
+              "removed_receipts": 1
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1,
+            3,
+            3
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "delayed_busy",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 4,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 9,
+        "witness": {
+          "order": [
+            "B",
+            "A"
+          ],
+          "times": [
+            3,
+            5
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "slot-b",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 3,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "busy",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "sqlite_errorcode": 5
+            }
+          ],
+          "cuts": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "crash_without_effect",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 6,
+        "witness": {
+          "order": [],
+          "times": [],
+          "answers": [],
+          "cuts": [
+            0,
+            0,
+            0
+          ],
+          "omitted": [
+            "A"
+          ],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "crash_with_effect",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 4,
+        "witness": {
+          "order": [
+            "A"
+          ],
+          "times": [
+            1
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            1
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    },
+    {
+      "id": "invalid_first_reply",
+      "expected_local": false,
+      "expected_joint": false,
+      "local_consistent": false,
+      "joint": {
+        "consistent": false,
+        "checked_observations": 2,
+        "first_failure": 1,
+        "frontier_sizes": [
+          1,
+          0
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 2,
+        "witness": null
+      },
+      "oracle_consistent": false,
+      "certificate_valid": null
+    },
+    {
+      "id": "changed_intent",
+      "expected_local": true,
+      "expected_joint": true,
+      "local_consistent": true,
+      "joint": {
+        "consistent": true,
+        "checked_observations": 3,
+        "first_failure": null,
+        "frontier_sizes": [
+          1,
+          1,
+          1
+        ],
+        "peak_frontier": 1,
+        "expanded_candidates": 5,
+        "witness": {
+          "order": [
+            "A",
+            "B"
+          ],
+          "times": [
+            1,
+            4
+          ],
+          "answers": [
+            {
+              "status": "recorded",
+              "recovery_epoch": 1,
+              "request_id": "request-α",
+              "outcome": {
+                "status": "reclaimed",
+                "lease": {
+                  "owner": 2,
+                  "token": 2
+                },
+                "previous": 1
+              }
+            },
+            {
+              "status": "request_conflict",
+              "recovery_epoch": 1,
+              "request_id": "request-α"
+            }
+          ],
+          "cuts": [
+            0,
+            1,
+            2
+          ],
+          "omitted": [],
+          "deferred": []
+        }
+      },
+      "oracle_consistent": true,
+      "certificate_valid": true
+    }
+  ],
+  "original_verifications": {
+    "dual-v1": {
+      "criteria": {
+        "complete_evidence": true,
+        "supported_execution": true,
+        "atomic_membership_and_bounds": true,
+        "atomic_prefix_consistency": true,
+        "paired_controls": true,
+        "weak_counterexamples_retained": true
+      },
+      "all_criteria_passed": true
+    },
+    "third-v1": {
+      "criteria": {
+        "complete_evidence": true,
+        "supported_execution": true,
+        "atomic_membership_and_bounds": true,
+        "atomic_prefix_consistency": true,
+        "matched_controls": true,
+        "weak_counterexamples_retained": true
+      },
+      "all_criteria_passed": true
+    }
+  },
+  "criteria": {
+    "complete_reanalysis": true,
+    "frontier_oracle_agreement": true,
+    "positive_certificates": true,
+    "expected_abstract_controls": true,
+    "joint_implies_local": true,
+    "atomic_whole_history": true
+  },
+  "all_criteria_passed": true
+}

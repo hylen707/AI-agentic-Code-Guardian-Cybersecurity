@@ -12,9 +12,23 @@ Use Python 3.11+ and the standard library on Linux for the current full suite an
 python -m unittest discover -s tests -v
 ```
 
-The historical Phase 6–16 runs passed 67, 85, 111, 141, 176, 209, 244, 283, 316, 353 and 386 tests; the current Phase 17 run passes 422. Retained overlap controllers use pipe selectors and numeric SQLite error metadata; older standalone runners retain their recorded requirements. Unit tests include injected failures and regression checks; they are separate from experiment sample counts.
+The historical Phase 6–17 runs passed 67, 85, 111, 141, 176, 209, 244, 283, 316, 353, 386 and 422 tests; the current Phase 25 suite passes 671. Retained overlap controllers use pipe selectors and numeric SQLite error metadata; older standalone runners retain their recorded requirements. Unit tests include injected failures and regression checks; they are separate from experiment sample counts.
 
-The commands below run the currently checked-out code. `--base-commit "$(git rev-parse HEAD)"` records that checkout's starting revision; the runner also hashes its executed source files. Use a clean checkout for an auditable rerun. Historical starting revisions and commands remain in the linked summaries. Neither `--base-commit` nor `--freeze-commit` checks out, downloads, or verifies a revision: both are caller-supplied provenance labels. The freeze value identifies the historical prospective design, not the current implementation.
+The commands below run the currently checked-out code. Older runners use `--base-commit "$(git rev-parse HEAD)"` as a provenance label; their independent verifiers check the relevant identities. These flags never check out or download source. Phase 25's read-only analysis additionally verifies its fixed base/freeze identities and pinned retained bytes before analysis. Use a clean checkout for an auditable rerun; historical commands remain in the linked summaries.
+
+## Latest analysis: one witness across retained observations
+
+```bash
+python experiments/run_joint_analysis.py \
+  --output /tmp/codeguardian-joint-v1.jsonl.gz \
+  --base-commit 508ab38dc8d3b88c039f43d92bc5a39047ba1283 \
+  --freeze-commit 3c868f988ab2007ec5c610e58e22d9cd5ce1b088
+python experiments/verify_joint_results.py /tmp/codeguardian-joint-v1.metadata.json
+```
+
+The runner reads all 3,240 Phase 23 and 2,592 Phase 24 rows already present in the repository; it does not start application workers. Both original verifiers must pass. An immutable adapter preserves the original clock, call identities and observation sequence; each result binds its original raw line and derived observation digest. Compare the evolving frontier with a separate full-order/cut oracle and independently replay every positive certificate. All twelve abstract controls are separate from retained-history counts. The verifier recomputes every analysis record and rejects changed sources, frozen inputs, raw bytes, missing rows or forged certificates. [Results and acceptance criteria](../docs/JOINT_FINDINGS.md).
+
+To verify the retained analysis directly, run `python experiments/verify_joint_results.py experiments/results/2026-12-07-joint-v1.metadata.json`. The five-call/sixteen-observation bounds are exact schema limits, not a frontier pruning budget. A failed history stays in the denominator; its joint search stops at the first exhausted frontier. Independent verification repeats analysis on the same evidence, not a new live-process experiment.
 
 ## Phase 17: restart accounting and truthful outcomes
 
