@@ -139,3 +139,7 @@ No application, worker or abstract specification source changes. A new input tem
 ## Phase 25: analysis without mechanism changes
 
 Application, worker, transport and earlier verifier/specification sources remain byte-identical. New modules under `experiments/` adapt the retained Phase 23/24 evidence, maintain one evolving witness across all observations, compare a separate full-order/cut oracle and replay positive certificates. The analysis never imports a mechanism or worker to obtain its verdict. Synthetic contradiction controls remain separate from retained application histories. [Method and evidence](../docs/JOINT_FINDINGS.md).
+
+## Phase 26: separate observable contract implementation
+
+No application, worker, transport or earlier model source changes. New standard-library modules under `experiments/` export direct retained-row events, parse the external lifecycle and implement a separate immutable API state machine. Independent observation digests, whole-history verdicts and prior positive certificates cross-check the two implementations. Canonical source comparison is a separate obligation from a standalone valid API explanation. [Contract](../docs/TRACE_CONTRACT.md) and [evidence](../docs/TRACE_FINDINGS.md).

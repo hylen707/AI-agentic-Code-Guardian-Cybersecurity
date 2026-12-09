@@ -12,11 +12,24 @@ Use Python 3.11+ and the standard library on Linux for the current full suite an
 python -m unittest discover -s tests -v
 ```
 
-The historical Phase 6–17 runs passed 67, 85, 111, 141, 176, 209, 244, 283, 316, 353, 386 and 422 tests; the current Phase 25 suite passes 671. Retained overlap controllers use pipe selectors and numeric SQLite error metadata; older standalone runners retain their recorded requirements. Unit tests include injected failures and regression checks; they are separate from experiment sample counts.
+The historical Phase 6–17 runs passed 67, 85, 111, 141, 176, 209, 244, 283, 316, 353, 386 and 422 tests; the current Phase 26 suite passes 705. Retained overlap controllers use pipe selectors and numeric SQLite error metadata; older standalone runners retain their recorded requirements. Unit tests include injected failures and regression checks; they are separate from experiment sample counts.
 
-The commands below run the currently checked-out code. Older runners use `--base-commit "$(git rev-parse HEAD)"` as a provenance label; their independent verifiers check the relevant identities. These flags never check out or download source. Phase 25's read-only analysis additionally verifies its fixed base/freeze identities and pinned retained bytes before analysis. Use a clean checkout for an auditable rerun; historical commands remain in the linked summaries.
+The commands below run the currently checked-out code. Older runners use `--base-commit "$(git rev-parse HEAD)"` as a provenance label; their independent verifiers check the relevant identities. These flags never check out or download source. The Phase 25/26 read-only analyses additionally verify fixed base/freeze identities and pinned retained bytes before analysis. Use a clean checkout for an auditable rerun; historical commands remain in the linked summaries.
 
-## Latest analysis: one witness across retained observations
+## Latest analysis: external trace contract and separate API model
+
+```bash
+python experiments/run_trace_analysis.py \
+  --output /tmp/codeguardian-trace-v1.jsonl.gz \
+  --freeze-commit 952ec039c9881a9ab27fffeb094f8d4eaf74159b
+python experiments/verify_trace_results.py /tmp/codeguardian-trace-v1.metadata.json
+```
+
+The runner revalidates Phase 25 and its original corpora, then exports every retained row directly as invoke/return/crash/snapshot events. A separate immutable API machine checks each full history; independently decoded observation digests and replayed positive certificates are compared with the pinned baseline. The new core imports no old transition function, adapter or mechanism. No new application workers are started by this analysis. [Normative contract](../docs/TRACE_CONTRACT.md) and [results](../docs/TRACE_FINDINGS.md).
+
+To verify the retained analysis, run `python experiments/verify_trace_results.py experiments/results/2026-12-09-trace-v1.metadata.json`. It reconstructs every export from its original source line and rejects altered content even with a recomputed archive hash. Standalone `experiments.external_trace.classification(wire)` distinguishes invalid, inconsistent and consistent supplied records; `matches_source(wire, source_wire)` adds canonical source equality. Whitespace/key-order/Unicode-escape changes are equivalent. A complete source is still a separate trust assumption, demonstrated by two frozen coherent omission/rewrite controls.
+
+## Phase 25: one witness across retained observations
 
 ```bash
 python experiments/run_joint_analysis.py \

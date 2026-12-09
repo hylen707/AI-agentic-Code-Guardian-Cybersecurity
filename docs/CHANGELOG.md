@@ -4,6 +4,12 @@ This record tracks implemented changes and their validation in reverse chronolog
 
 Do not record a planned feature as completed, and do not describe a test as passing unless it has actually been run and its output checked.
 
+## 2026-12-09 — External trace lifecycle, separate API machine and source binding
+
+- Froze the Phase 26 protocol, normative contract, manifest and thirty exact controls at `952ec039c9881a9ab27fffeb094f8d4eaf74159b` before implementation. Preserved inherited source and evidence bytes.
+- Exported all 5,832 retained histories directly into ordered API/snapshot events. A separate immutable transition implementation agrees with every earlier verdict and observation digest; all 5,160 positive retained certificates replay. No new retained discrepancy was found. Coherent omission/rewrite controls pass standalone consistency and fail source comparison.
+- All 705 tests passed, including 34 new regressions. Independent recomputation passes all six criteria and revalidates Phase 25 plus the original corpora. Schema errors, semantic contradictions, benign formatting and source-binding changes have distinct outcomes. [Findings and reproduction](TRACE_FINDINGS.md).
+
 ## 2026-12-07 — Joint observation witnesses on retained evidence
 
 - Froze the Phase 25 analytical protocol, pinned corpus manifest and twelve abstract controls at `3c868f988ab2007ec5c610e58e22d9cd5ce1b088` before implementing the new algorithms. Preserved inherited mechanism, worker, transport, verifier/specification and raw evidence bytes.

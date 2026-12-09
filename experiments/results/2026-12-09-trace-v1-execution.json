@@ -1,0 +1,48 @@
+{
+  "scope": "Phase 26 external trace analysis on retained Phase 23/24 evidence and Phase 25 certificates",
+  "commands": [
+    {
+      "name": "full_suite",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-12-09T01:46:32.023710+00:00",
+      "elapsed_seconds": 82.495,
+      "exit_code": 0,
+      "output": "experiments/results/2026-12-09-trace-v1-tests.txt"
+    },
+    {
+      "name": "external_analysis",
+      "command": [
+        "python",
+        "experiments/run_trace_analysis.py",
+        "--output",
+        "experiments/results/2026-12-09-trace-v1.jsonl.gz",
+        "--freeze-commit",
+        "952ec039c9881a9ab27fffeb094f8d4eaf74159b"
+      ],
+      "started_at_utc": "2026-12-09T01:47:54.519779+00:00",
+      "elapsed_seconds": 68.689,
+      "exit_code": 0,
+      "output": "/tmp/trace-run-log.txt"
+    },
+    {
+      "name": "independent_verification",
+      "command": [
+        "python",
+        "experiments/verify_trace_results.py",
+        "experiments/results/2026-12-09-trace-v1.metadata.json"
+      ],
+      "started_at_utc": "2026-12-09T01:49:03.209581+00:00",
+      "elapsed_seconds": 73.05,
+      "exit_code": 0,
+      "output": "experiments/results/2026-12-09-trace-v1-verification.json"
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "base_commit": "1b8077d611ef9f20adafd3c1805a6162c35a6ef4",
+  "freeze_commit": "952ec039c9881a9ab27fffeb094f8d4eaf74159b",
+  "analyzed_at_utc": "2026-12-09T01:49:03.195720+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "results_file": "2026-12-09-trace-v1.jsonl.gz",
+  "results_sha256": "3538cc95fb73d3b7e6f8cd0fc4637212d49bda5ee715678ad794485b9abd2625",
+  "manifest_sha256": "5b4af2574fe145306f1d73d39ddc4dacbb9e34b0135614995421ff61b6ca9616",
+  "source_sha256": {
+    "docs/DUAL_PROTOCOL.md": "585411d80936745f0a47a20c1c5dc53fb24d95ec8afebe9659085656e45df5d8",
+    "docs/JOINT_PROTOCOL.md": "aad21ad13524bd65a7ffae2c78afee0c166e3ba3634de5a1aaee5b51746b07f0",
+    "docs/THIRD_PROTOCOL.md": "199f9332c8f1176e2cfbaa6ee16f1b445e8c76d6d25d63515e8dd32402cdc6ba",
+    "experiments/generate_dual.py": "72655b5b36dc40d1b03b76ad08777821025fcb78a5f0457a02c35938b407307f",
+    "experiments/generate_histories.py": "9b51ac73e113c23cf9391065eb900d9db17d1254b2377890389d7cfb7b20abf5",
+    "experiments/generate_third.py": "cdc9aeb637e275c6297c380c58d75d11d53f2a5f1e8602d263c0a4cca20c4542",
+    "experiments/joint_history.py": "1fd0a49710f863a11ed5914fc43139b610cb3de533a776fa004411404c1157eb",
+    "experiments/joint_observations.py": "87e4544a6c6e3d2ba732e2f833c725141a6aec56aabcc241e1339c416a9d19da",
+    "experiments/joint_oracle.py": "06d8d060217ab3b3b9a4c63aa9b5db8ff83c136da2d15c50cf3a4ef911184e8f",
+    "experiments/resume_worker.py": "02e59aded9c8ef1cee4c7af87747ff129a62ddea4f723fc60e431d0b7bda3e88",
+    "experiments/retention_worker.py": "ffba5e77e280216b70ec166ee4acdfcd5ba3d5e97dafc3a20aa0e32619aff0d0",
+    "experiments/run_dual_comparison.py": "d96ab52c1d02f19a9764d27b71949f9d76bf9b15ebdc1a6d1fdaa690d9fb710a",
+    "experiments/run_exploration.py": "2a229ae69be675b02f9cc9bdb76159ba7ad0d555227fbd753af96cfb55f54b60",
+    "experiments/run_joint_analysis.py": "a0c6a5171608edb37fc846ae91e654b034ea831cfa5df20c9b6d718b5dee7e5c",
+    "experiments/run_resume_comparison.py": "c10f6b72d79027e3e871decabef0d8d11376e3060db69837e328db6c864d534b",
+    "experiments/run_retention_comparison.py": "65e8b090facafc5a519fa5729c3c2ab5d037cc0a99df7b1f93453d7bdda93354",
+    "experiments/run_third_comparison.py": "d2a10686233a2bf67a937268d7d1d7fb3d67fd38f0027ea56c130b443295e285",
+    "experiments/tasks/dual-eval-v1/grammar.json": "e402414f4d25e955924648c07b77e88534ac44b074469046c40c99657110b647",
+    "experiments/tasks/joint-eval-v1/controls.json": "2b77495f57d20b0fa7795c673040f167d8fa27fb46593daa90c0af43edb25ccd",
+    "experiments/tasks/joint-eval-v1/manifest.json": "0464dad238c7881f08c664bf00e7c17ea8cbe2c0b6ac55c4eb3e21f7ed225ac3",
+    "experiments/tasks/third-eval-v1/grammar.json": "a0a42c26566ac127906c0ce9a405f12acfc1e97aa091c58f773fc50f900fe61d",
+    "experiments/verify_dual_results.py": "3a75b6f2f170f03d3c0142b17c2566a5cd427c902d1a22c5f83d603b2c47df9c",
+    "experiments/verify_exploration.py": "a18be826814d23578d67a5adb74d4edff3d88833c6ae44b55bf1fb877f92bfdd",
+    "experiments/verify_joint_results.py": "e37fbff96efea0004acea0383256f827bce92860841c2e4b4a6ad67719c86ba8",
+    "experiments/verify_retention_results.py": "60a0c2b3627200b4e92393b7fb5a4e112348cba3dbe04900758c3fb6f6928cbf",
+    "experiments/verify_third_results.py": "bdf000b09726393e608d98a722cc557f4ee0abacb5d693d03af4562eb5f23a60",
+    "src/caller_store.py": "3f5ba01839720cc0683a0c91a88dc4dba6ce46e798a537e48b81be667bcdfb33",
+    "src/codeguardian.py": "0b39f00369fbafecf2728fe9d955ad7c398bdc013f76b476eb25239a7b61d892",
+    "src/compaction_store.py": "77ec1cedc48d0cd55eb4b2db0e160bfd9186b922618ea86d61405c4e68f3ed20",
+    "src/descriptor_executor.py": "8617f19694c1c1c7e6170883d69533a32e736b084962b139e4c0a1093a248804",
+    "src/executor_gate.py": "8c1e9eeeb1693ad29b851a2911774fedf5b9fc7f575e337ee96a896783d71501",
+    "src/identity_gate.py": "450db103321977435021b7c258f4ddfa69b3562d6da9eef046c93f98fd505c4e",
+    "src/overlap_store.py": "b897232c73b7e788d2a4dd8afc9cd7098ab533b63490f6e97047331cb9481e24",
+    "src/progress_store.py": "67bacd8d45725cbfc2338129cfaf5de38a0c1eee3eff68cefbb13e163dd0843e",
+    "src/publication_store.py": "8945045677dcd29ebb5dfb77fff419a430ffa599ae250073f15d69985ba0c979",
+    "src/reclamation/store.py": "f63407bf7b967d1824171414ad76d8fe46901706ee159b903d5d80aaae92791e",
+    "src/recovery_requests/store.py": "0d01f6837888645378f39d60dae9c176f395ff118d82bdb39361be95dc482b7a",
+    "src/recovery_retention/store.py": "ff5f6209d2238ff8bb2b4cf601a8b496a75eaea53190b8d7e7f8a8cbfeb7b90b",
+    "src/resolution_store.py": "c89e57aef6c109a0f84d0eb07ee50b6b80780334d7968047e705d97d8d9889af",
+    "src/restart_store.py": "2217286781af060da5ca380a53e00229ee02807aea7224b43b910493c6fbbd49",
+    "src/resumption_store.py": "f84b96aa042732fc98eedac4bb1962e5ac80977a26afb98c269569edbc907b5e",
+    "src/retirement_store.py": "406b9e5b1993080a75fbe08db9ee3cfee42bad45d5f2da2b74f27e7b53ecb2ca",
+    "src/retry_store.py": "e94062ccf9f693f3e2f5914260a5b7fc317831dd6b0ffcd7faee7dc46201c087",
+    "src/revision_authority.py": "68fcc0ba652b546de179b1d2e3baac3cd713234bba72b83b5821b38fcb3f16b5",
+    "src/selection_store.py": "31cd3ab935035865edb633a9d11e4112c8d01db86704187d42bf462e1df099cb",
+    "src/verified_content_reader.py": "29578e41946b637beaefd53ab7f44d8771559434881ab1d0930ffc77e9f735b2",
+    "tests/test_dual.py": "b6ccd8280ff57a139f6b37124efccc3ed0c8848c52b2ed4a21927ba0bf9d566b",
+    "tests/test_joint.py": "8243559c627c83737cfcd246b76f310d9cda245bbde17553a294846ca64dcda8",
+    "tests/test_third.py": "fad4abac0e0588e95dc8e10f8d670d2846aa313c50c596357092f611ee25aab9",
+    "experiments/trace_spec.py": "be53f317be219f41fa9684f8b3b107646136081860d81c5ba66df63c119a0bc4",
+    "experiments/external_trace.py": "b9f2176d683c0baf04003e9ee109b2d573da86965ac2b55edfe7614a51e48804",
+    "experiments/trace_export.py": "cc4748fcbbcccfa28710d6ec3b541e029349a7f346a3ebd9033e3f06d196f951",
+    "experiments/verify_trace_results.py": "b073c1ff761986c694ab5d95253f256c132ed2b4b7363d575247261dfb6803e8",
+    "experiments/run_trace_analysis.py": "80b4868f0d18bde4dffa26b5eb6cfbfaf8da02ce7c187c3d463a5703631382e6",
+    "tests/test_trace.py": "c40a699d6ca33171af9533923f327f3b2acb91320220cb61571786fed784f6a4",
+    "docs/TRACE_CONTRACT.md": "66f55141145d6a0bb2aa55dd0fddb9767846ad7bf4fc1645b796b2ebce5f9e08",
+    "docs/TRACE_PROTOCOL.md": "c23a3b34121008452c98efeaef9fe0ba2e3d057a97ad193919f2dc86c72d2c2e",
+    "experiments/tasks/trace-eval-v1/controls.json": "22b214ad83f0a36ef4e849f15de1bbb5b8ebc45b7e29689d277bda8579f85cbc"
+  },
+  "baseline_verification": {
+    "all_criteria_passed": true,
+    "criteria": {
+      "complete_reanalysis": true,
+      "frontier_oracle_agreement": true,
+      "positive_certificates": true,
+      "expected_abstract_controls": true,
+      "joint_implies_local": true,
+      "atomic_whole_history": true
+    }
+  },
+  "controls": [
+    {
+      "id": "joint_empty",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_pending_then_recorded",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_producer_a_resolved",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_producer_b_resolved",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_producer_swap",
+      "expected_classification": "inconsistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "inconsistent"
+    },
+    {
+      "id": "joint_forgotten_effect",
+      "expected_classification": "inconsistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "inconsistent"
+    },
+    {
+      "id": "joint_late_replay",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_delayed_busy",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_crash_without_effect",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_crash_with_effect",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "joint_invalid_first_reply",
+      "expected_classification": "inconsistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "inconsistent"
+    },
+    {
+      "id": "joint_changed_intent",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "duplicate_invocation",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "call identity reused or bound exceeded"
+    },
+    {
+      "id": "orphan_return",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "completion requires an existing live call"
+    },
+    {
+      "id": "duplicate_return",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "completion requires an existing live call"
+    },
+    {
+      "id": "crash_after_return",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "completion requires an existing live call"
+    },
+    {
+      "id": "backward_clock",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "contiguous sequence and monotonic time required"
+    },
+    {
+      "id": "sequence_gap",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "contiguous sequence and monotonic time required"
+    },
+    {
+      "id": "unknown_method",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "supported method required"
+    },
+    {
+      "id": "boolean_time",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "exact bounded integer required"
+    },
+    {
+      "id": "float_request_owner",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "exact bounded integer required"
+    },
+    {
+      "id": "missing_terminal_snapshot",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "terminal snapshot required"
+    },
+    {
+      "id": "duplicate_json_key",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "duplicate JSON object key"
+    },
+    {
+      "id": "nonfinite_json",
+      "expected_classification": "invalid",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "invalid",
+      "reason": "nonfinite JSON number"
+    },
+    {
+      "id": "pretty_json",
+      "expected_classification": "consistent",
+      "expected_binding": true,
+      "binding": true,
+      "classification": "consistent"
+    },
+    {
+      "id": "reordered_object_keys",
+      "expected_classification": "consistent",
+      "expected_binding": true,
+      "binding": true,
+      "classification": "consistent"
+    },
+    {
+      "id": "escaped_unicode",
+      "expected_classification": "consistent",
+      "expected_binding": true,
+      "binding": true,
+      "classification": "consistent"
+    },
+    {
+      "id": "live_tail",
+      "expected_classification": "consistent",
+      "expected_binding": null,
+      "binding": null,
+      "classification": "consistent"
+    },
+    {
+      "id": "unbound_snapshot_omission",
+      "expected_classification": "consistent",
+      "expected_binding": false,
+      "binding": false,
+      "classification": "consistent"
+    },
+    {
+      "id": "unbound_coherent_rewrite",
+      "expected_classification": "consistent",
+      "expected_binding": false,
+      "binding": false,
+      "classification": "consistent"
+    }
+  ],
+  "summary": {
+    "dual-v1": {
+      "erase_only": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 9012,
+          "snapshots": 5052,
+          "consistent": 449,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 449,
+          "certificate_failures": 0
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 9012,
+          "snapshots": 5052,
+          "consistent": 449,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 449,
+          "certificate_failures": 0
+        }
+      },
+      "cached_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 8972,
+          "snapshots": 5012,
+          "consistent": 525,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 525,
+          "certificate_failures": 0
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 8972,
+          "snapshots": 5012,
+          "consistent": 525,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 525,
+          "certificate_failures": 0
+        }
+      },
+      "atomic_floor": {
+        "ab": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 8880,
+          "snapshots": 4920,
+          "consistent": 540,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 540,
+          "certificate_failures": 0
+        },
+        "ba": {
+          "histories": 540,
+          "complete": 540,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 540,
+          "invalid_traces": 0,
+          "events": 8880,
+          "snapshots": 4920,
+          "consistent": 540,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 540,
+          "certificate_failures": 0
+        }
+      }
+    },
+    "third-v1": {
+      "erase_only": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 176,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 176,
+          "certificate_failures": 0
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 172,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 172,
+          "certificate_failures": 0
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 176,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 176,
+          "certificate_failures": 0
+        }
+      },
+      "cached_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 236,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 236,
+          "certificate_failures": 0
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 244,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 244,
+          "certificate_failures": 0
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5616,
+          "snapshots": 3024,
+          "consistent": 264,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 264,
+          "certificate_failures": 0
+        }
+      },
+      "atomic_floor": {
+        "before": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5544,
+          "snapshots": 2952,
+          "consistent": 288,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 288,
+          "certificate_failures": 0
+        },
+        "between": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5544,
+          "snapshots": 2952,
+          "consistent": 288,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 288,
+          "certificate_failures": 0
+        },
+        "after": {
+          "histories": 288,
+          "complete": 288,
+          "analysis_errors": 0,
+          "original_infrastructure_errors": 0,
+          "valid_traces": 288,
+          "invalid_traces": 0,
+          "events": 5544,
+          "snapshots": 2952,
+          "consistent": 288,
+          "baseline_disagreements": 0,
+          "adapter_disagreements": 0,
+          "positive_certificates": 288,
+          "certificate_failures": 0
+        }
+      }
+    }
+  }
+}

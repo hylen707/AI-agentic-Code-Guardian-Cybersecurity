@@ -2,6 +2,14 @@
 
 This dated record connects research questions, executed work, evidence, and interpretation. Entries preserve what was known at the time, including failures and superseded next steps. Narrative dates use Asia/Seoul; raw artifact filenames use UTC.
 
+## 2026-12-09 — A consistent supplied history can still omit its source
+
+**Question and prospective design.** Froze the [trace analysis protocol](TRACE_PROTOCOL.md), [normative external contract](TRACE_CONTRACT.md), six-artifact manifest and thirty exact controls at `952ec039c9881a9ab27fffeb094f8d4eaf74159b` before implementing the new exporter, parser and immutable API machine. Retained execution and Phase 25 outcomes were known. Separate code from the original adapter and transition function; retain full denominators.
+
+**Observation.** All 5,832 external exports are structurally valid and preserve 56,968 snapshots. Every observation digest and whole-history verdict agrees with Phase 25; all 5,160 positive retained certificates replay. No new discrepancy is found. Two coherent source changes pass standalone analysis while failing comparison with the selected complete record; twelve malformed controls remain distinct from three semantic contradictions.
+
+**Validation and next boundary.** All 705 tests passed, including 34 new regressions and nine positive abstract certificate replays. All six analytical criteria pass; earlier evidence and source bytes revalidate. New core modules import no older model, adapter or mechanism. Equality to a pinned record does not authenticate its observer. Next: deliberate dropped, duplicated or delayed events at the collection boundary with a separately committed reference. [Evidence and limits](TRACE_FINDINGS.md).
+
 ## 2026-12-07 — Separate snapshot explanations must preserve earlier effects
 
 **Question and prospective design.** Froze the [joint analytical protocol](JOINT_PROTOCOL.md), pinned Phase 23/24 corpus manifest and twelve abstract controls at `3c868f988ab2007ec5c610e58e22d9cd5ce1b088` before the new checker existed. Earlier datasets and outcomes were known. Require one evolving witness, a separate complete-order/cut oracle and positive certificate replay, preserving all inherited source and evidence bytes.
