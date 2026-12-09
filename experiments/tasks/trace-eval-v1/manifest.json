@@ -1,0 +1,41 @@
+{
+  "schema_version": "trace-eval-v1",
+  "base_commit": "1b8077d611ef9f20adafd3c1805a6162c35a6ef4",
+  "expected_records": 5832,
+  "max_calls": 5,
+  "max_observations": 16,
+  "max_events": 26,
+  "control_count": 30,
+  "controls": "experiments/tasks/trace-eval-v1/controls.json",
+  "contract": "docs/TRACE_CONTRACT.md",
+  "pinned": [
+    {
+      "path": "experiments/results/2026-12-02-dual-v1.metadata.json",
+      "sha256": "0b0424573a1b1192c23727fa1348c1190cd8cb058ec24997381569fece9b0a32"
+    },
+    {
+      "path": "experiments/results/2026-12-02-dual-v1.jsonl.gz",
+      "sha256": "bb69a8c85a6a8224ad989057ec11ad910b0676e5af53427179394965a6b84639"
+    },
+    {
+      "path": "experiments/results/2026-12-03-third-v1.metadata.json",
+      "sha256": "3d556a596ea9a01a056e93c7a349fd298349ac4641886a28613798b2d952278d"
+    },
+    {
+      "path": "experiments/results/2026-12-03-third-v1.jsonl.gz",
+      "sha256": "a10085bbce225bd67fa8de77755dca9303d33ec82e9d9dd90762ea466534eb1a"
+    },
+    {
+      "path": "experiments/results/2026-12-07-joint-v1.metadata.json",
+      "sha256": "a21311b3e92fcdf2492a9d38f8abe0de3b4314bef1416316d465fdd4a439006d"
+    },
+    {
+      "path": "experiments/results/2026-12-07-joint-v1.jsonl.gz",
+      "sha256": "cff07ba76222d54b31d6e995fef33c909ba0fd8b725544cfebbd66b1d6b3e26d"
+    }
+  ],
+  "expected_binding_gaps": [
+    "unbound_snapshot_omission",
+    "unbound_coherent_rewrite"
+  ]
+}
